@@ -1,0 +1,347 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-size: 45px;
+}
+
+p {
+    font-size: 18px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    /* space between will put both div at equal spaces */
+
+    /* justify-content: flex-start → both would go to the left
+        justify-content: flex-end → both would go to the right
+        justify-content: center → both would go to the center
+        justify-content: space-around → equal space on both sides of each element
+        justify-content: space-between → pushes ends apart, filling the space between them */
+    align-items: center;
+    padding: 0px 30px;
+}
+
+.fa-bars {
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.content-left {
+    width: 40%;
+    padding: 30px;
+}
+
+.content-right {
+    width: 40%;
+}
+
+.content-right img {
+    height: auto;
+    width: 100%;
+}
+
+.content-left p {
+    padding: 20px 0px;
+}
+
+.content-left button {
+    padding: 10px 25px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+    background-color: black;
+    color: wheat;
+    outline: none;
+    border: none;
+}
+
+.first,
+.second,
+.third {
+    height: 350px;
+    width: 33.33%;
+    color: white;
+    text-align: center;
+    padding-top: 85px;
+}
+
+.first {
+    background-color: black;
+}
+
+.second {
+    background-color: skyblue;
+}
+
+.third {
+    background-color: rgb(57, 186, 237);
+}
+
+.first h1,
+.second h1,
+.third h1 {
+    font-weight: bold;
+}
+
+.first p,
+.second p,
+.third p {
+    padding: 30px;
+}
+
+.body-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about {
+    text-align: center;
+}
+
+.fa-arrows-turn-to-dots {
+    font-size: 50px;
+    padding-top: 80px;
+}
+
+.about h1 {
+    padding-top: 20px;
+}
+
+.about p {
+    padding: 20px 400px;
+}
+
+.about button {
+    color: black;
+    background-color: white;
+    font-weight: bold;
+    padding: 10px 35px;
+    cursor: pointer;
+    font-size: 15px;
+    outline: none;
+    border: 1px solid grey;
+}
+
+/* image section css */
+.image {
+    width: 50%;
+}
+
+.image img {
+    height: 500px;
+    width: 100%;
+}
+
+.image-content {
+    width: 50%;
+    height: 500px;
+    padding: 100px;
+    background-color: skyblue;
+    color: white;
+}
+
+.image-section {
+    display: flex;
+    padding-top: 50px;
+    /* text-align: left; */
+}
+
+.image-content p {
+    padding: 15px 0px;
+}
+
+.image-content button {
+    color: skyblue;
+    background-color: white;
+    padding: 10px 35px;
+    cursor: pointer;
+    font-size: 15px;
+    outline: none;
+    border: none;
+    border-radius: 50px;
+}
+
+/* service section css */
+.service-header {
+    text-align: center;
+    padding: 50px;
+}
+
+.service-header h1 {
+    padding-top: 20px;
+}
+
+.service-header p {
+    padding-top: 18px;
+}
+
+.service-box-1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.service-box-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.service-first {
+    height: 350px;
+    width: 350px;
+    text-align: center;
+    padding: 10px;
+}
+
+.service-first h1 {
+    font-size: 30px !important;
+}
+
+.icon {
+    background-color: skyblue;
+    border-radius: 50px;
+    height: 100px;
+    width: 100px;
+    text-align: center;
+    margin-left: 120px;
+}
+
+.fa-chess-king,
+.fa-volume-high,
+.fa-window-maximize,
+.fa-palette,
+.fa-dumpster,
+.fa-share-nodes {
+    padding: 34px 0px;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+.service-first h1 {
+    padding-top: 20px;
+}
+
+.service-first p {
+    padding-top: 20px;
+    color: gray;
+}
+
+/* detail section css */
+.detail-header {
+    height: 500px;
+    width: 50%;
+    background-color: rgb(233, 231, 231);
+    padding: 70px;
+}
+
+.detail-img {
+    width: 50%;
+    height: 500px;
+}
+
+.detail-img img {
+    height: 500px;
+    width: 100%;
+}
+
+.detail-block {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+.detail-para {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.detail-header p {
+    padding-top: 10px;
+}
+
+.detail-header button {
+    color: white;
+    background-color: skyblue;
+    padding: 10px 35px;
+    cursor: pointer;
+    font-size: 15px;
+    outline: none;
+    border: none;
+    border-radius: 50px;
+    margin-top: 15px;
+}
+
+/* info section css */
+.info-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 200px;
+    background-color: skyblue;
+    color: white;
+    height: 200px;
+}
+
+.info-header p {
+    padding-top: 10px;
+}
+
+.info-btn button {
+    color: skyblue;
+    background-color: white;
+    padding: 10px 30px;
+    cursor: pointer;
+    font-size: 15px;
+    outline: none;
+    border: none;
+    border-radius: 50px;
+}
+
+.business {
+    text-align: center;
+    padding-top: 50px;
+}
+
+.business-section {
+    height: 400px;
+}
+
+.business-section button {
+    margin-top: 250px;
+    padding: 10px 30px;
+    background-color: black;
+    color: white;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+.footer {
+    height: 100px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.footer a {
+    color: skyblue;
+    text-decoration: none;
+}
